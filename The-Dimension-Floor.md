@@ -164,7 +164,7 @@ $`\Delta`$ as the ramification divisor with $`\pi^*(\text{branch conic})=2\Delta
 
 Three lemmas and one cited theorem.
 
-> **Lemma 6.4a (the generic polynomial has monodromy $`S_n`$).** Let
+> **Lemma 6.4a** (the generic polynomial has monodromy $`S_n`$). Let
 > $`k(e_1,\dots,e_n)\subset k(t_1,\dots,t_n)`$ be the inclusion of the field of
 > symmetric rational functions into all rational functions of $`n`$ variables
 > ($`\mathrm{char}\,k=0`$; $`e_i`$ the elementary symmetric functions). This
@@ -177,7 +177,7 @@ polynomial with distinct roots is Galois, with $`\mathrm{Gal}\hookrightarrow S_n
 acting on the roots; conversely every permutation of $`t_1,\dots,t_n`$ is a
 field automorphism fixing each $`e_i`$. So $`\mathrm{Gal}=S_n`$. ∎
 
-> **Lemma 6.4b (degree-$`2`$ extensions are Galois).** If $`[E:F]=2`$ and
+> **Lemma 6.4b** (degree-$`2`$ extensions are Galois). If $`[E:F]=2`$ and
 > $`\mathrm{char}\,F=0`$, then $`E/F`$ is Galois.
 
 **Proof.** $`E=F(\theta)`$ for any $`\theta\in E\smallsetminus F`$, with

@@ -32,7 +32,7 @@ twisted cubic $`\Gamma`$ of perfect cubes. Their little groups differ
 boost for $`(2,1)`$; for $`(1,1,1)`$ only the finite anharmonic group $`S_3`$;
 for $`(3)`$ a Borel subgroup.
 
-> **Proposition 7.1 (the $`d=3`$ trichotomy).** Let
+> **Proposition 7.1** (the $`d=3`$ trichotomy). Let
 > $`\pi:\mathbb{P}^1\times\mathbb{P}^2\to\mathbb{P}^3`$ be the multiplication
 > map of [Speyer], with ramification divisor $`R=\{\mathrm{Res}=0\}`$ of class
 > $`(2,1)`$; for a dual cubic $`D`$ let $`X_D=\{\mathrm{Res}(L,Q)=1,\ D(LQ)=1\}`$
@@ -46,19 +46,19 @@ for $`(3)`$ a Borel subgroup.
 > According to the root pattern of $`D`$, equivalently the contact of $`H_D`$
 > with the twisted cubic $`\Gamma`$:
 >
-> **(1)** *Triple root ($`H_D`$ osculating).* Up to equivalence $`D`$ is the
+> **(1)** *Triple root* ($`H_D`$ osculating). Up to equivalence $`D`$ is the
 > evaluation $`C\mapsto C(1,0)`$, so $`D(LQ)=L(1,0)\,Q(1,0)=pc`$ and
 > $`\pi^{-1}H_D`$ is reducible. On $`X_D=\{\mathrm{Res}=1,\ pc=1\}`$ the
 > coordinate $`p`$ is a nonconstant unit, and in fact
 > $`X_D\cong\mathbb{G}_m\times\mathbb{A}^2`$; since
 > $`\mathcal O(\mathbb{A}^3)^\times=\mathbb{C}^\times`$, $`X_D\not\cong\mathbb{A}^3`$.
 >
-> **(2)** *Double root ($`H_D`$ tangent, not osculating).* The removed prime
+> **(2)** *Double root* ($`H_D`$ tangent, not osculating). The removed prime
 > divisors have classes $`\{(2,1),(1,1)\}`$, a unimodular basis:
 > $`\mathrm{Cl}=0`$ and constant units, and $`X_D\cong\mathbb{A}^3`$
 > [Tao, Speyer]: the miracle.
 >
-> **(3)** *Distinct roots ($`H_D`$ transverse).* The removed classes are the
+> **(3)** *Distinct roots* ($`H_D`$ transverse). The removed classes are the
 > *same* unimodular pair $`\{(2,1),(1,1)\}`$: again $`\mathrm{Cl}=0`$ and
 > constant units, so no divisor-class invariant separates this case from
 > case (2). Nevertheless $`X_D\not\cong\mathbb{A}^3`$, by Theorem 7.2 below.
@@ -173,7 +173,7 @@ anticipate but the Euler characteristic.
 
 ## 3. The higher slices and the family floor
 
-> **Proposition 7.4 (the $`d\ge4`$ slices).** For every $`d\ge4`$ and every
+> **Proposition 7.4** (the $`d\ge4`$ slices). For every $`d\ge4`$ and every
 > hyperplane datum $`D`$, the group $`\mu_{d-2}=\{(\zeta,\zeta^{-1}):\zeta^{d-2}=1\}`$
 > acts freely on $`X_D=\{\mathrm{Res}=1,\,D(LQ)=1\}`$ by
 > $`(L,Q)\mapsto(\zeta L,\zeta^{-1}Q)`$, the quotient map
@@ -203,7 +203,7 @@ varieties, and $`\chi_c(\mathbb{A}^d)=1\notin(d-2)\mathbb{Z}`$ for $`d\ge4`$.
 chatbot output, the same $`(d-2)`$-fold roots-of-unity multiplicity on a
 special fibre; the kernel $`\mu_{d-2}`$ is its rigorous global form.) ∎
 
-> **Proposition 7.5 (the $`|a-b|=1`$ wall).** In the family
+> **Proposition 7.5** (the $`|a-b|=1`$ wall). In the family
 > $`\mu_{a,b}:\mathrm{Sym}^a\times\mathrm{Sym}^b\to\mathrm{Sym}^{a+b}`$ with
 > slices $`X=\{\mathrm{Res}(F,G)=1,\ \langle D,FG\rangle=1\}`$, $`D`$ any nonzero
 > functional: if $`a=b`$, the torus $`\mathbb{G}_m`$ acts freely on $`X`$ by
@@ -240,8 +240,8 @@ this wiki.)
 ## 4. Where the question stands
 
 Within the family $`\mathbb{P}^1\times\mathbb{P}^{d-1}`$ the criterion now
-reads: *the slice is $`\cong\mathbb{A}^d`$ iff the removed classes are a
-unimodular basis, units are constant, and $`\chi_c=1`$*, with the unimodularity
+reads: the slice is $`\cong\mathbb{A}^d`$ iff the removed classes are a
+unimodular basis, units are constant, and $`\chi_c=1`$, with the unimodularity
 clause binding at $`d\neq3`$ (Skooi's determinant $`d-2`$ and
 Proposition 7.4) and off the adjacent-degree columns (Proposition 7.5), and the
 topological clause separating the $`d=3`$ strata. Whether these clauses, with

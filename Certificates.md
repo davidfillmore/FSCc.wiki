@@ -19,7 +19,7 @@ v/bin/python slicing-verify.py    # 76 checks, ~10 s
 
 | Block | Checks | Certifies | Page |
 |---|---|---|---|
-| [01] The dictionary | 1.1–1.6 (16) | $`\mathrm{Res}=p^2e-pqd+q^2c`$; $`\mathrm{Res}=Q(-q,p)`$; $`B(Q,Q)=\mathrm{disc}`$, $`\mathrm{disc}(L^2)=0`$, $`B(L^2,Q)=-2\mathrm{Res}`$; the Kisil trace pairing, $`\det C_Q=\tfrac14\mathrm{disc}`$, $`\det Z=0`$, incidence, **$`\mathrm{tr}(C_QZ_L)=\mathrm{Res}`$**, $`Z_L=p^2Z(-q/p)`$; $`M_Q=2JS_Q`$, $`Jg^{\mathsf T}J^{-1}=g^{-1}`$, $`M_{Q\circ g}=g^{-1}M_Qg`$, $`\det M_Q=-\mathrm{disc}`$; full $`\mathrm{SL}_2`$-invariance of $`\mathrm{Res}`$ | [The inversive dictionary](The-Inversive-Dictionary) |
+| [01] The dictionary | 1.1–1.6 (16) | $`\mathrm{Res}=p^2e-pqd+q^2c`$; $`\mathrm{Res}=Q(-q,p)`$; $`B(Q,Q)=\mathrm{disc}`$, $`\mathrm{disc}(L^2)=0`$, $`B(L^2,Q)=-2\mathrm{Res}`$; the Kisil trace pairing, $`\det C_Q=\tfrac14\mathrm{disc}`$, $`\det Z=0`$, incidence, $`\mathrm{tr}(C_QZ_L)=\mathrm{Res}`$, $`Z_L=p^2Z(-q/p)`$; $`M_Q=2JS_Q`$, $`Jg^{\mathsf T}J^{-1}=g^{-1}`$, $`M_{Q\circ g}=g^{-1}M_Qg`$, $`\det M_Q=-\mathrm{disc}`$; full $`\mathrm{SL}_2`$-invariance of $`\mathrm{Res}`$ | [The inversive dictionary](The-Inversive-Dictionary) |
 | [02] The stabilizer torus | 2.1–2.8 (8) | the combined torus preserves $`\mathrm{Res}`$ and $`pd+qc`$; the separate weights of torus and scalings; slice weights $`(2,-2,-4)`$; Tao's parametrisation closes and inverts; $`F(tx,y/t,z/t^2)=(t^{-2}F_1,t^{-1}F_2,tF_3)`$ | [The stabilizer torus](The-Stabilizer-Torus-and-the-EPH-Trichotomy) |
 | [03] The $`n=2`$ dead end | 3.1–3.3 (3) | $`(1,1)`$: $`\mathrm{Res}`$ is scaling-invariant; $`AD=BC`$ and $`C=B-1`$; $`(1,2)`$: $`\mathrm{Res}\mapsto\lambda_1^2\lambda_2\mathrm{Res}`$ | [The dimension floor](The-Dimension-Floor) |
 | [05] Representation obstructions | 5.1–5.3 (3) | the pairing on $`\mathrm{Sym}^2`$ is symmetric and on $`\mathrm{Sym}^3`$ alternating; the $`\mathrm{Sym}^3`$ pairing is $`\mathrm{SL}_2`$-invariant; the Clebsch–Gordan dimension count | [The Möbius group and binary forms](The-Mobius-Group-and-Binary-Forms) |
@@ -53,7 +53,7 @@ repository on September 5, 2026.
   explicit coordinates and Sawin's bundle argument [Tao, Speyer]; the suites
   certify the parametrisation identities (checks 2.6–2.7) and the divisor
   bookkeeping, not the isomorphism itself.
-- **The $`d\ge4`$ excision data** on $`\mathbb{P}^1\times\mathbb{P}^{d-1}`$
+- **The higher excision data** on $`\mathbb{P}^1\times\mathbb{P}^{d-1}`$, $`d\ge4`$,
   (the ranks of the detector forms and the unimodularity failure for each
   $`d`$) are certified in the program's private phase-2 block [07], which is not
   reproduced here; Proposition 7.4 is certified here at the level of the

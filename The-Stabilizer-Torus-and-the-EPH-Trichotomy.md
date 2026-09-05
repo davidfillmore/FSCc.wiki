@@ -80,7 +80,7 @@ $`\lambda^{-4}`$; the forward parametrisation $`b=1+ay`$,
 $`c=1-\tfrac32ay+a^2z`$ is manifestly weight-consistent ($`b=q`$ and $`c`$
 invariant).
 
-*Step 5: the stabilizer of $`D`$ is the torus.* Identify $`D`$, up to its
+*Step 5:* the stabilizer of $`D`$ is the torus. Identify $`D`$, up to its
 constant, with the dual binary cubic $`s^2t`$, i.e. with the root divisor
 $`2\cdot[0]+1\cdot[\infty]`$ on $`\mathbb{P}^1`$: a double root and a simple
 root at two distinct points. An element $`g\in\mathrm{SL}_2`$ with

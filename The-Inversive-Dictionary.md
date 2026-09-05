@@ -110,7 +110,7 @@ and factors; Proposition 3.2 is the statement that survives every convention.
 The next theorem shows that in Kisil's own matrix convention the constant is
 exactly $`1`$.
 
-> **Theorem 3.3 ($`\mathrm{Res}`$ is the power of the point).** Let $`C_Q`$ be
+> **Theorem 3.3** ($`\mathrm{Res}`$ is the power of the point). Let $`C_Q`$ be
 > the cycle matrix (4) of $`Q`$ and let $`Z_L`$ be the unnormalised zero-radius
 > cycle of $`L`$. Then, in Kisil's convention and with no normalising constant,
 > ```math

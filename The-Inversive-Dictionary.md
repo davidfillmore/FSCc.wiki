@@ -103,9 +103,9 @@ vectors), and
 B(L^2,Q)=(2pq)d-2p^2e-2q^2c=-2\left(p^2e-pqd+q^2c\right)=-2\,\mathrm{Res}(L,Q). \qquad\blacksquare
 ```
 
-This is the convention-free heart of the dictionary: *the resultant of $`L`$
+This is the convention-free heart of the dictionary: the resultant of $`L`$
 and $`Q`$ is the invariant inner product of $`Q`$ against the null vector
-$`L^2`$.* Different sources normalise the cycle pairing with different signs
+$`L^2`$. Different sources normalise the cycle pairing with different signs
 and factors; Proposition 3.2 is the statement that survives every convention.
 The next theorem shows that in Kisil's own matrix convention the constant is
 exactly $`1`$.
@@ -202,8 +202,8 @@ Assembling: *cycle* $`=`$ binary quadratic; *zero-radius cycle* $`=`$ perfect
 square $`=`$ point of $`\mathbb{P}^1`$; $`\det=`$ radius² $`=\tfrac14\mathrm{disc}`$;
 *cycle product* $`=-\tfrac12\times`$ polarised discriminant; *point-on-cycle
 incidence* $`=\{\mathrm{Res}=0\}=`$ the ramification divisor removed in
-[Speyer]; and Tao's stratum $`\mathrm{Res}(L,Q)=1`$ is the statement *the point
-of $`L`$ sits at unit power from the point-pair of $`Q`$*. One may state the
+[Speyer]; and Tao's stratum $`\mathrm{Res}(L,Q)=1`$ is the statement that the point
+of $`L`$ sits at unit power from the point-pair of $`Q`$. One may state the
 whole counterexample in the idiom of nineteenth-century circle geometry:
 
 > *Take a point and a point-pair on the projective line with the power of the

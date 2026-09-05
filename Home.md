@@ -14,7 +14,7 @@ $`\mathrm{Sym}^1\times\mathrm{Sym}^2\to\mathrm{Sym}^3`$, restricted to the
 stratum $`\mathrm{Res}(L,Q)=1`$ and sliced by a differential operator with a
 double root. These pages record one observation and what follows from it:
 
-> **The $`\mathrm{SL}_2`$-invariant core of that construction coincides, exactly
+> **The SL₂-invariant core of that construction coincides, exactly
 > and not by analogy, with the classical cycle formalism of Schwerdtfeger,
 > Fillmore–Springer, Cnops, and Kisil.** Cycles are binary quadratics,
 > zero-radius cycles are points, and the resultant *is* the invariant cycle

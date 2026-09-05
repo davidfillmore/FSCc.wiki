@@ -19,7 +19,7 @@ imposes two conditions, $`\mathrm{Res}(L,Q)=1`$ and $`D(LQ)=1`$. Each condition
 breaks part of the symmetry. What survives is exactly a one-parameter group;
 its charges on the slice coordinates are $`(2,-2,-4)\propto(1,-1,-2)`$; and its
 $`\mathrm{SL}_2`$-part is precisely the *stabilizer of the double-root
-configuration of $`D`$*, which, having two distinct fixed points on the
+configuration* of $`D`$, which, having two distinct fixed points on the
 projective line, is a Möbius transformation of the hyperbolic kind. In the
 language of the [construction page](The-Fillmore-Springer-Cnops-Construction),
 the residual symmetry is a boost, and its hyperbolic character is forced by the

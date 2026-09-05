@@ -195,8 +195,8 @@ transpositions, which generate $`S_n`$; so normality would force
 $`S_a\times S_b=S_n`$, contradicting its index $`\binom na\ge n\ge3`$. ∎ (Checks
 C.6 and C.7 verify the two cases $`n=3`$ and $`n=2`$ by direct conjugation.)
 
-> **Theorem 6.4 (no Keller map has generic fibre degree two; the floor is
-> $`n=3`$).**
+> **Theorem 6.4** (no Keller map has generic fibre degree two; the floor is
+> $`n=3`$).
 >
 > **(1)** If a Keller map $`F:\mathbb{C}^n\to\mathbb{C}^n`$ has generic fibre
 > of cardinality $`2`$, then it is invertible, so no such map exists. *(Uses

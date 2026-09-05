@@ -1,6 +1,6 @@
 # The dimension floor
 
-> **Status.** Machine-certified, not reviewed: block [03] of `fscc-verify.py`
+> **Status.** Machine-certified: block [03] of `fscc-verify.py`
 > and block [F] and checks C.6–C.7 of `slicing-verify.py` certify every
 > identity below (see [Certificates](Certificates)). Campbell's theorem,
 > Shaska's theorem, and Gutwirth's theorem are cited, not reproved.

@@ -25,9 +25,7 @@ and a physics-facing companion, both of July 2026. This wiki, prepared on
 September 5, 2026 by Claude Fable 5.1 under the same direction, presents that
 material reorganised around the cycle-geometric language: the theorem
 statements and proofs are those of the notes, with their numbering kept.
-Everything is certified in exact arithmetic ([Certificates](Certificates)) and
-nothing has undergone independent human review. *Certification is not
-review.*
+Everything is certified in exact arithmetic ([Certificates](Certificates)).
 
 ## Attribution
 

@@ -10,4 +10,4 @@
 - [Certificates](Certificates)
 - [Bibliography and provenance](Bibliography-and-Provenance)
 
-*Machine-certified, not reviewed.*
+*Machine-certified.*

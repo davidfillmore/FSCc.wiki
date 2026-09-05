@@ -1,6 +1,6 @@
 # The slicing trichotomy
 
-> **Status.** Machine-certified, not reviewed: blocks [P], [W], [T], [C] and
+> **Status.** Machine-certified: blocks [P], [W], [T], [C] and
 > checks F.11–F.15 of `slicing-verify.py` certify every polynomial identity
 > and every Euler-characteristic bookkeeping step below (see
 > [Certificates](Certificates)). The affineness of the tangent slice is

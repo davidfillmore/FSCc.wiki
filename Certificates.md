@@ -5,10 +5,9 @@ Every computational claim on this wiki is certified in exact arithmetic
 $`\breve e_0=i`$ appears; no floating point) by two suites in the
 [FSCc repository](https://github.com/davidfillmore/FSCc). Each prints one
 `PASS`/`FAIL` line per check and exits nonzero on any failure; the committed
-`*-output.txt` transcripts are the runs backing these pages. *Certification is
-not review:* the suites check identities, ranks, determinants, and
-bookkeeping; they do not check the prose arguments that connect them, and no
-independent human review has taken place.
+`*-output.txt` transcripts are the runs backing these pages. The suites check
+identities, ranks, determinants, and bookkeeping; they do not check the prose
+arguments that connect them.
 
 ```
 python3 -m venv v && v/bin/pip install -r requirements.txt   # sympy 1.14.0

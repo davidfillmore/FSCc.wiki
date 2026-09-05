@@ -1,11 +1,10 @@
 # FSCc: the Fillmore–Springer–Cnops construction and the Jacobian counterexample
 
-> **Status.** Machine-certified, not independently reviewed. Every computational
-> claim on these pages is certified in exact arithmetic by the suites in the
+> **Status.** Machine-certified. Every computational claim on these pages is
+> certified in exact arithmetic by the suites in the
 > [FSCc repository](https://github.com/davidfillmore/FSCc) (see
-> [Certificates](Certificates)); the mathematics has not undergone human peer
-> review. *Certification is not review.* Provenance, sources, and the
-> disclosures owed to concurrent work are on
+> [Certificates](Certificates)). Provenance, sources, and the disclosures owed
+> to concurrent work are on
 > [Bibliography and provenance](Bibliography-and-Provenance).
 
 On July 19–20, 2026, L. Alpöge announced a counterexample to the Jacobian

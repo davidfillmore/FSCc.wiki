@@ -1,6 +1,6 @@
 # The inversive dictionary
 
-> **Status.** Machine-certified, not reviewed: every identity on this page is
+> **Status.** Machine-certified: every identity on this page is
 > block [01] or [00] of `fscc-verify.py` (see [Certificates](Certificates)).
 > Conventions are those of [The Möbius group and binary forms](The-Mobius-Group-and-Binary-Forms).
 

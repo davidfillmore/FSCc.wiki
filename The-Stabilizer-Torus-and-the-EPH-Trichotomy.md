@@ -1,6 +1,6 @@
 # The stabilizer torus and the EPH trichotomy
 
-> **Status.** Machine-certified, not reviewed: Theorem 4.1 is block [02] of
+> **Status.** Machine-certified: Theorem 4.1 is block [02] of
 > `fscc-verify.py` (checks 2.1–2.8); the little groups of §4 are checks C.2–C.7
 > of `slicing-verify.py` (see [Certificates](Certificates)). Conventions as on
 > [The inversive dictionary](The-Inversive-Dictionary).

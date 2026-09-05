@@ -102,21 +102,25 @@ whose values stay in the coefficient field.) In the substitution convention of
 these pages the conjugating matrix is an embedded copy $`\rho(g)=P^{-1}gP`$ of
 $`g`$, made explicit on the [dictionary page](The-Inversive-Dictionary).
 
-Three consequences of the definition:
+Three consequences of the definition.
 
-- **Radius.** $`\det C=l^2-km`$ is the squared radius, up to the model constant;
-  for $`C_Q`$ it equals $`\tfrac14\mathrm{disc}\,Q`$.
-- **Zero-radius cycles are points.** The cycles with $`\det C=0`$ encode points
-  equivariantly [Kisil 2010, Def. 3.12, Lemma 3.14]. Writing the cycle of
-  $`(u-u_0)^2`$, that is $`(k,l,m)=(1,u_0,u_0^2)`$,
-  ```math
-  Z(u_0)=\begin{pmatrix} i\,u_0 & u_0^2\\ 1 & -i\,u_0\end{pmatrix},\qquad \det Z(u_0)=0,
-  ```
-  a rank-one nilpotent matrix encoding the point $`u_0`$.
-- **Incidence is a trace.** Pairing a cycle against a point-cycle evaluates the
-  quadratic at the point: $`\mathrm{tr}\bigl(C_Q\,Z(u_0)\bigr)=Q(u_0,1)`$, which
-  vanishes exactly when the point lies on the cycle [Kisil 2010, §4]. This is
-  the power of the point, computed as an invariant trace.
+**Radius.** $`\det C=l^2-km`$ is the squared radius, up to the model constant;
+for $`C_Q`$ it equals $`\tfrac14\mathrm{disc}\,Q`$.
+
+**Zero-radius cycles are points.** The cycles with $`\det C=0`$ encode points
+equivariantly [Kisil 2010, Def. 3.12, Lemma 3.14]. Writing the cycle of
+$`(u-u_0)^2`$, that is $`(k,l,m)=(1,u_0,u_0^2)`$,
+
+```math
+Z(u_0)=\begin{pmatrix} i\,u_0 & u_0^2\\ 1 & -i\,u_0\end{pmatrix},\qquad \det Z(u_0)=0,
+```
+
+a rank-one nilpotent matrix encoding the point $`u_0`$.
+
+**Incidence is a trace.** Pairing a cycle against a point-cycle evaluates the
+quadratic at the point: $`\mathrm{tr}\bigl(C_Q\,Z(u_0)\bigr)=Q(u_0,1)`$, which
+vanishes exactly when the point lies on the cycle [Kisil 2010, §4]. This is
+the power of the point, computed as an invariant trace.
 
 The general trace pairing is, entry by entry,
 $`\mathrm{tr}(C_1C_2)=-2l_1l_2+m_1k_2+k_1m_2`$; the imaginary units cancel.

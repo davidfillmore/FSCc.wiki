@@ -15,8 +15,7 @@ conducted an independent mathematical audit of the publication surfaces. That
 audit identified the missing factor $`|a-b|`$ in the formerly stated general
 fibre count (the resultant normalisation has $`|a-b|`$ scalar solutions for
 each root split, while equal degrees retain a full $`\mathbb{G}_m`$);
-Theorem 6.4 and Proposition 7.5 were corrected accordingly. This cross-model
-audit is an internal adversarial review, not external peer review.
+Theorem 6.4 and Proposition 7.5 were corrected accordingly.
 
 The results were written up by the author in two notes, *The inversive
 geometry of the Jacobian-conjecture counterexample, via the Fillmore–Springer

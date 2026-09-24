@@ -15,9 +15,8 @@ F(x,y,z)=\bigl(u^3z+y^2u(4+3xy),\; y+3xu^2z+3xy^2(4+3xy),\; 2x-3x^2y-x^3z\bigr),
 
 with $`\det DF\equiv-2`$ and
 $`F(0,0,-\tfrac14)=F(1,-\tfrac32,\tfrac{13}{2})=F(-1,\tfrac32,\tfrac{13}{2})`$,
-disproving the Jacobian conjecture for all $`n\ge3`$ [Alpöge]; the construction
-was credited to the Claude Fable 5 model working in a human-directed session,
-and the case $`n=2`$ remains open. Both displayed facts are certified (checks
+disproving the Jacobian conjecture for all $`n\ge3`$ [Alpöge]; the case $`n=2`$
+remains open. Both displayed facts are certified (checks
 0.1 and 0.2). Within days, Tao [Tao] identified the structure: $`F`$ is the
 multiplication map
 

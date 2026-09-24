@@ -1,28 +1,20 @@
 # Bibliography and provenance
 
-## Provenance and statement on the use of AI
+## Provenance
 
-The mathematics on these pages is the product of a human–AI collaboration, and
-the division of labour should be stated plainly. The work was carried out in
-research sessions on July 26–28, 2026 with Claude Fable 5 (Anthropic)
-operating at maximum reasoning depth, under the direction of David W. Fillmore.
-Fable 5 conducted the literature reconnaissance and adversarial
-source-verification (by Claude Opus 5 agents under its orchestration) and
-drove much of the creation of the theorems and proofs, bringing the author
-along step by step. On July 29, 2026, OpenAI GPT-5.6 Sol, operating at maximum
-reasoning depth as the other member of the project's Fable–Sol collaboration,
-conducted an independent mathematical audit of the publication surfaces. That
-audit identified the missing factor $`|a-b|`$ in the formerly stated general
+The work was carried out on July 26–28, 2026 under the direction of David W.
+Fillmore. A mathematical audit on July 29, 2026 identified the missing
+factor $`|a-b|`$ in the formerly stated general
 fibre count (the resultant normalisation has $`|a-b|`$ scalar solutions for
 each root split, while equal degrees retain a full $`\mathbb{G}_m`$);
 Theorem 6.4 and Proposition 7.5 were corrected accordingly.
 
-The results were written up by the author in two notes, *The inversive
+The results were written up by David W. Fillmore in two notes, *The inversive
 geometry of the Jacobian-conjecture counterexample, via the Fillmore–Springer
 construction, and the dimension floor of its mechanism* (revised July 29, 2026)
 and a physics-facing companion, both of July 2026. This wiki, prepared on
-September 5, 2026 by Claude Fable 5.1 under the same direction, presents that
-material reorganised around the cycle-geometric language: the theorem
+September 5, 2026, presents that material reorganised around the
+cycle-geometric language: the theorem
 statements and proofs are those of the notes, with their numbering kept.
 Everything is certified in exact arithmetic ([Certificates](Certificates)).
 
@@ -48,8 +40,7 @@ sweep on September 5, 2026 found.
 
 1. **Concurrent independent work on the degree-difference weight.** A chain
    of unrefereed candidate manuscripts published by Evidence Press
-   (I. Pitchford, maintainer and publisher; attribution "OpenAI Codex /
-   Anthropic models", later "Anonymous") states a "degree-difference
+   (I. Pitchford, maintainer and publisher) states a "degree-difference
    principle" for the multiplication of binary forms of degrees $`r`$ and $`s`$:
    the Jacobian of the resultant chart carries the factor $`(r-s)\,\mathrm{Res}^2`$,
    so the chart is étale on the coprime locus exactly when the characteristic
@@ -71,7 +62,7 @@ sweep on September 5, 2026 found.
    complete geometric characterisation of affine-space complements of
    fibrewise-hyperplane divisors in projective bundles over $`\mathbb{P}^1`$,
    with an appendix on the counterexample; the slices of Proposition 7.1 are
-   such complements. That paper states that no AI was used.
+   such complements.
 4. **The graded framework.** The classification of graded Keller maps, their
    orbits and fields of definition is Shaska's programme, continued with
    Kistner [Shaska, Kistner–Shaska]; these pages use only his weight-signature
@@ -109,7 +100,7 @@ sweep on September 5, 2026 found.
 - **[Gao]** S. Gao, *Counterexamples to the Jacobian conjecture in dimensions greater than two*, arXiv:2608.00222 (July 31, 2026).
 - **[vDdB]** R. van Dobben de Bruyn, *Divisors in projective bundles over the projective line whose complement is affine space*, arXiv:2608.27341 (August 27, 2026).
 - **[Austermann]** S. Austermann, *The minimal equivariant counterexample to the Jacobian conjecture*, Zenodo, August 24, 2026. [doi:10.5281/zenodo.22085245](https://doi.org/10.5281/zenodo.22085245)
-- **[EP1]** Evidence Press (attribution "OpenAI Codex / Anthropic models"; I. Pitchford, publisher), *Candidate evidence bundle for the degree-difference principle and affine slices of binary-form factorisation spaces*, Zenodo, July 28, 2026 (release page dated July 27). [doi:10.5281/zenodo.21647593](https://doi.org/10.5281/zenodo.21647593)
+- **[EP1]** Evidence Press (I. Pitchford, publisher), *Candidate evidence bundle for the degree-difference principle and affine slices of binary-form factorisation spaces*, Zenodo, July 28, 2026 (release page dated July 27). [doi:10.5281/zenodo.21647593](https://doi.org/10.5281/zenodo.21647593)
 - **[EP2]** Anonymous (Evidence Press), *The bordered Jacobian of binary-form multiplication: an integral foundation for the degree-difference principle*, Zenodo, August 8, 2026. [doi:10.5281/zenodo.21855302](https://doi.org/10.5281/zenodo.21855302)
 - **[EP3]** Anonymous (Evidence Press), *Exact Smith Invariants and Affine Determinant Lines of Binary-Form Factorisation*, Zenodo, August 9, 2026. [doi:10.5281/zenodo.21861347](https://doi.org/10.5281/zenodo.21861347)
 

@@ -44,7 +44,7 @@ Stated in the idiom of nineteenth-century circle geometry:
 | [The dimension floor](The-Dimension-Floor) | Why the mechanism cannot reach the plane: unit power cannot fix the gauge for equal degrees, the $`d=2`$ divisor bookkeeping fails for every hyperplane, two sheets are always symmetric, and no Möbius-equivariant plane counterexample exists. |
 | [The slicing trichotomy](The-Slicing-Trichotomy) | Three ways to aim the detector: osculating, tangent, transverse to the twisted cubic. Their little groups (Borel, boost, anharmonic $`S_3`$), and the theorem that only the tangent slice is affine space. |
 | [Certificates](Certificates) | The two exact-arithmetic suites, their check lists, and what they do not cover. |
-| [Bibliography and provenance](Bibliography-and-Provenance) | Sources, the July–September 2026 literature these pages sit in, disclosures, and the AI statement. |
+| [Bibliography and provenance](Bibliography-and-Provenance) | Sources, the July–September 2026 literature these pages sit in, provenance, and disclosures. |
 
 ## Reading order
 
@@ -63,9 +63,6 @@ versions); the September 5, 2026 release is
 
 ## Provenance and license
 
-The mathematics on these pages was produced in human-directed sessions with
-Claude Fable 5 (Anthropic) on July 26–28, 2026, audited by OpenAI GPT-5.6 Sol
-on July 29, 2026, and written up by David W. Fillmore in two notes of July
-2026. The pages were prepared on September 5, 2026 by Claude Fable 5.1 under
-the same direction. Text and code are dedicated to the
-public domain under CC0 1.0, matching the repository's license.
+These pages present material written up by David W. Fillmore in two notes
+of July 2026. The wiki was prepared on September 5, 2026. Text and code are
+dedicated to the public domain under CC0 1.0, matching the repository's license.

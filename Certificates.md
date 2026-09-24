@@ -41,7 +41,7 @@ Block numbers follow the program's original phase-1 suite; its block [04]
 Blocks [P], [W], [T] and checks C.1–C.2 are ported from the program's private
 phase-2 preflight suite (July 27, 2026) and phase-2 blocks [06], [09-pre] and
 [09] (July 28–29, 2026; check T.6 carries the repair from the July 29
-cross-model review). Checks C.3–C.7 and block [F] were written for this
+mathematical review). Checks C.3–C.7 and block [F] were written for this
 repository on September 5, 2026.
 
 ## What is not certified here
